@@ -9,8 +9,6 @@ namespace Job_Description_Optimization.Models.Services
 
         Task<SocialPostDto> GenerateSocialPostsAsync(string jobDescription, string tone = "professional");
 
-
-
     }
 }
 

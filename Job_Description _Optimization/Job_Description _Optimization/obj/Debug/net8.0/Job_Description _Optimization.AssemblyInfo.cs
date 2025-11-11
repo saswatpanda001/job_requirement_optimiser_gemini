@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Job_Description _Optimization")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1752654fda3da07a7d5c69102f260d2808bd6272")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74a8adb2512bc880968d70d548d45190fb7e9051")]
 [assembly: System.Reflection.AssemblyProductAttribute("Job_Description _Optimization")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Job_Description _Optimization")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

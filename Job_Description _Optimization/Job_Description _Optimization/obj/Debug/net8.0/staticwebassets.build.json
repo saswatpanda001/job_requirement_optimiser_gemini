@@ -1,12 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "pIRRjGN2NnGq1lHKmjlMo5ofL6K3QGP3ZdSMmNBdgus=",
-  "Source": "Job_Description _Optimization",
-  "BasePath": "_content/Job_Description _Optimization",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": [],
-  "Endpoints": []
-}
+{"Version":1,"Hash":"pIRRjGN2NnGq1lHKmjlMo5ofL6K3QGP3ZdSMmNBdgus=","Source":"Job_Description _Optimization","BasePath":"_content/Job_Description _Optimization","Mode":"Default","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}

@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
-
 namespace Job_Description_Optimization.Models
+
 {
     public class User
     {
