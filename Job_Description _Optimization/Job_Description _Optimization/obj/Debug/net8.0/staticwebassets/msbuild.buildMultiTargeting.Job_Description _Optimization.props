@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Job_Description _Optimization.props" />
+</Project>

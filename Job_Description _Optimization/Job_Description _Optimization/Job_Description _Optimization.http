@@ -1,0 +1,6 @@
+@Job_Description__Optimization_HostAddress = http://localhost:5067
+
+GET {{Job_Description__Optimization_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

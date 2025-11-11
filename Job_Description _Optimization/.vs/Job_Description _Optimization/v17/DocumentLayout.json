@@ -1,0 +1,425 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\controllers\\jobdescriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\controllers\\jobdescriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\models\\analysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\models\\analysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\services\\analysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\services\\analysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\models\\personamatchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\models\\personamatchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\models\\jobdescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\models\\jobdescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\services\\iaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\services\\iaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\dtos\\socialpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\dtos\\socialpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\dtos\\jobdescriptiondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\dtos\\jobdescriptiondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\migrations\\20251002015449_nullable-field-added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\migrations\\20251002015449_nullable-field-added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\middleware\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\middleware\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\migrations\\20251002003824_database-updated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\migrations\\20251002003824_database-updated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\job_description _optimization.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\job_description _optimization.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|c:\\users\\saswat\\documents\\project\\app\\job_description _optimization\\job_description _optimization\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7A1A64B-38DD-4D05-BF67-DF6CFA30F0DF}|Job_Description _Optimization\\Job_Description _Optimization.csproj|solutionrelative:job_description _optimization\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JobDescriptionController.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Controllers\\JobDescriptionController.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Controllers\\JobDescriptionController.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Controllers\\JobDescriptionController.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Controllers\\JobDescriptionController.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAiwLgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T23:00:05.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PersonaMatchResult.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Models\\PersonaMatchResult.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Models\\PersonaMatchResult.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Models\\PersonaMatchResult.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Models\\PersonaMatchResult.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T01:28:12.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwDgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:59:33.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AiService.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Services\\AiService.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Services\\AiService.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Services\\AiService.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Services\\AiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:52:25.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Program.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Program.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Program.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Program.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAG8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T18:22:30.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ErrorHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Middleware\\ErrorHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Middleware\\ErrorHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Middleware\\ErrorHandlingMiddleware.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Middleware\\ErrorHandlingMiddleware.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswCUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T23:46:28.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\appsettings.json",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\appsettings.json",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\appsettings.json",
+              "RelativeToolTip": "Job_Description _Optimization\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-01T21:27:56.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AnalysisService.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Services\\AnalysisService.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Services\\AnalysisService.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Services\\AnalysisService.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Services\\AnalysisService.cs",
+              "ViewState": "AgIAADYBAAAAAAAAAAAowFIBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:58:23.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthDto.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Dtos\\AuthDto.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Dtos\\AuthDto.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Dtos\\AuthDto.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Dtos\\AuthDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:48:11.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AnalysisResult.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Models\\AnalysisResult.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Models\\AnalysisResult.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Models\\AnalysisResult.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Models\\AnalysisResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T21:16:36.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JobDescription.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Models\\JobDescription.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Models\\JobDescription.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Models\\JobDescription.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Models\\JobDescription.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T21:16:15.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T21:11:11.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SocialPostDto.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Dtos\\SocialPostDto.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Dtos\\SocialPostDto.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Dtos\\SocialPostDto.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Dtos\\SocialPostDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:45:02.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "JobDescriptionDtos.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Dtos\\JobDescriptionDtos.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Dtos\\JobDescriptionDtos.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Dtos\\JobDescriptionDtos.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Dtos\\JobDescriptionDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:48:55.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Services\\AuthService.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Services\\AuthService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAwwF4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:54:18.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAiService.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Services\\IAiService.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Services\\IAiService.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Services\\IAiService.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Services\\IAiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:51:59.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Models\\User.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Models\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:46:04.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:54:05.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:50:37.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20251002015449_nullable-field-added.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Migrations\\20251002015449_nullable-field-added.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Migrations\\20251002015449_nullable-field-added.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Migrations\\20251002015449_nullable-field-added.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Migrations\\20251002015449_nullable-field-added.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:54:49.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T00:46:13.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20251002003824_database-updated.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Migrations\\20251002003824_database-updated.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Migrations\\20251002003824_database-updated.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Migrations\\20251002003824_database-updated.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\Migrations\\20251002003824_database-updated.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAEYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T00:38:25.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\WeatherForecast.cs",
+              "RelativeToolTip": "Job_Description _Optimization\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T00:51:22.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Job_Description _Optimization.http",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Job_Description _Optimization.http",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Job_Description _Optimization.http",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Job_Description _Optimization.http",
+              "RelativeToolTip": "Job_Description _Optimization\\Job_Description _Optimization.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-09T00:52:02.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Job_Description _Optimization\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\saswat\\Documents\\project\\App\\Job_Description _Optimization\\Job_Description _Optimization\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Job_Description _Optimization\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T00:46:31.488Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
